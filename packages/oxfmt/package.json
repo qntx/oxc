@@ -42,12 +42,12 @@
   },
   "devDependencies": {
     "@types/node": "26.6.6",
-    "oxfmt": "0.74.0",
+    "oxfmt": "0.79.0",
     "typescript": "7.0.2",
-    "vite-plus": "1.4.0"
+    "vite-plus": "1.7.0"
   },
   "peerDependencies": {
-    "oxfmt": ">=0.74.0 <1.0.0"
+    "oxfmt": ">=0.79.0 <1.0.0"
   },
   "peerDependenciesMeta": {
     "oxfmt": {

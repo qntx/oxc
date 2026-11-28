@@ -46,18 +46,18 @@ const oxfmtPkg = loadJson(
 );
 
 const oxlintPin = dep(vitePlus, "dependencies", "oxlint").replace(/^=/, "");
-const tsgolintPin = dep(vitePlus, "dependencies", "oxlint-tsgolint").replace(/^=/, "");
+const tsrsPin = dep(vitePlus, "dependencies", "tsrs").replace(/^=/, "");
 const oxfmtPin = dep(vitePlus, "dependencies", "oxfmt").replace(/^=/, "");
 
 test("devDependency versions equal the vite-plus pins", () => {
   expect(dep(oxlintPkg, "devDependencies", "oxlint")).toBe(oxlintPin);
-  expect(dep(oxlintPkg, "devDependencies", "oxlint-tsgolint")).toBe(tsgolintPin);
+  expect(dep(oxlintPkg, "devDependencies", "tsrs")).toBe(tsrsPin);
   expect(dep(oxfmtPkg, "devDependencies", "oxfmt")).toBe(oxfmtPin);
 });
 
 test("peer floors match the vite-plus pins", () => {
   expect(dep(oxlintPkg, "peerDependencies", "oxlint")).toBe(`^${oxlintPin}`);
-  expect(dep(oxlintPkg, "peerDependencies", "oxlint-tsgolint")).toBe(`>=${tsgolintPin}`);
+  expect(dep(oxlintPkg, "peerDependencies", "tsrs")).toBe(`>=${tsrsPin}`);
   expect(dep(oxfmtPkg, "peerDependencies", "oxfmt")).toBe(`>=${oxfmtPin} <1.0.0`);
 });
 

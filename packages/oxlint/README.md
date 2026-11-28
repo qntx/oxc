@@ -10,7 +10,7 @@ Shareable [Oxlint](https://oxc.rs/docs/guide/usage/linter.html) config for Vite+
 bun add -d @qntx/oxlint @qntx/oxfmt
 ```
 
-Do **not** add `oxlint`, `oxfmt`, or `oxlint-tsgolint` to a Vite+ app — `vp` already nests them. Requires Vite+ 1.4.0 or later (oxlint `^1.89.0`, oxlint-tsgolint `>=7.0.2004`).
+Do **not** add `oxlint`, `oxfmt`, or `tsrs` to a Vite+ app — `vp` already nests them. Requires Vite+ 1.7.0 or later (oxlint `^1.94.0`, tsrs `>=7.1.0-beta.tsrs2`).
 
 ## Usage
 
