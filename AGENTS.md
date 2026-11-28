@@ -17,7 +17,7 @@
 
 ## Invariants
 
-- Toolchain alignment: the `oxlint`, `oxfmt`, and `oxlint-tsgolint` devDependencies equal the exact versions `vite-plus` pins, and the peer floors equal them. `tests/versions.test.ts` enforces this; Dependabot ignores them. Bump them only together with a `vite-plus` bump, then re-run the inventory tests.
+- Toolchain alignment: the `oxlint`, `oxfmt`, and `tsrs` devDependencies equal the exact versions `vite-plus` pins, and the peer floors equal them. `tests/versions.test.ts` enforces this; Dependabot ignores them. Bump them only together with a `vite-plus` bump, then re-run the inventory tests.
 - XOR: lint never owns what oxfmt prints — printer-owned rules stay `off`. `tests/xor.test.ts` enforces this.
 - Dependency policy: `devDependencies` are exact-pinned (`bunfig.toml` `exact = true`).
 
