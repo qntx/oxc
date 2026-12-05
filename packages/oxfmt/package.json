@@ -41,10 +41,10 @@
     "prepublishOnly": "vp run build"
   },
   "devDependencies": {
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "oxfmt": "0.79.0",
     "typescript": "7.0.2",
-    "vite-plus": "1.7.0"
+    "vite-plus": "1.8.0"
   },
   "peerDependencies": {
     "oxfmt": ">=0.79.0 <1.0.0"
