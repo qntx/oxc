@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   oxlint:
-    uses: qntx/workflows/.github/workflows/publish-npm.yml@17df48621f924b8405a6b105e1cbe335563f37b6 # v3.1.0
+    uses: qntx/workflows/.github/workflows/publish-npm.yml@a4d30143c131c2220153323fd3090cac9c65e5e2 # v4.1.0
     permissions:
       contents: read
       id-token: write
@@ -21,7 +21,7 @@ jobs:
       working-directory: packages/oxlint
 
   oxfmt:
-    uses: qntx/workflows/.github/workflows/publish-npm.yml@17df48621f924b8405a6b105e1cbe335563f37b6 # v3.1.0
+    uses: qntx/workflows/.github/workflows/publish-npm.yml@a4d30143c131c2220153323fd3090cac9c65e5e2 # v4.1.0
     permissions:
       contents: read
       id-token: write
