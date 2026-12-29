@@ -43,14 +43,14 @@
   },
   "devDependencies": {
     "@types/node": "26.6.12",
-    "oxlint": "1.94.0",
-    "tsrs": "7.1.0-beta.tsrs2",
+    "oxlint": "1.98.0",
+    "tsrs": "7.1.0-rc.5",
     "typescript": "7.1.2",
     "vite-plus": "1.11.1"
   },
   "peerDependencies": {
-    "oxlint": "^1.94.0",
-    "tsrs": ">=7.1.0-beta.tsrs2"
+    "oxlint": "^1.98.0",
+    "tsrs": ">=7.1.0-rc.5"
   },
   "peerDependenciesMeta": {
     "oxlint": {
