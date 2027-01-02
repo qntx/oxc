@@ -44,7 +44,7 @@
     "@types/node": "26.6.12",
     "oxfmt": "0.83.0",
     "typescript": "7.1.2",
-    "vite-plus": "1.11.1"
+    "vite-plus": "1.12.0"
   },
   "peerDependencies": {
     "oxfmt": ">=0.83.0 <1.0.0"
